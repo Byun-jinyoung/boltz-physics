@@ -32,8 +32,8 @@ Source of the additions (relative to base Boltz):
 Requires Python `>=3.10,<3.13`.
 
 ```bash
-git clone <this-repo-url> boltz-physics-constraints
-cd boltz-physics-constraints
+git clone https://github.com/Byun-jinyoung/boltz-physics.git
+cd boltz-physics
 pip install -e .
 ```
 
@@ -143,6 +143,12 @@ pytest tests/
 
 ## License & attribution
 
-This is a derivative work of **Boltz** (see `LICENSE`, MIT). All original Boltz
-copyright and license terms are retained. Please cite the upstream Boltz-1 /
-Boltz-2 papers in addition to this fork when using it.
+This project is licensed under the **Apache License 2.0** (see `LICENSE`).
+
+It is a derivative work of **Boltz** (Boltz-1 / Boltz-2), which is distributed
+under the MIT License. The original Boltz MIT license and copyright notice are
+retained in `LICENSE.Boltz`, and third-party attribution is recorded in
+`NOTICE`. Please cite the upstream Boltz-1 / Boltz-2 papers in addition to this
+fork when using it.
+
+Upstream: https://github.com/jwohlwend/boltz

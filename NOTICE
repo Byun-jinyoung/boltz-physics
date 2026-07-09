@@ -1,0 +1,22 @@
+boltz-physics
+Copyright 2026 Jinyoung Byun
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+------------------------------------------------------------------------
+Third-party components
+------------------------------------------------------------------------
+
+This project is a derivative work of Boltz (Boltz-1 / Boltz-2):
+
+    Boltz
+    Copyright (c) 2024 Jeremy Wohlwend, Gabriele Corso, Saro Passaro
+    Licensed under the MIT License.
+
+The original Boltz source code retains its MIT license. A copy of the
+original MIT license is provided in LICENSE.Boltz. Modifications and
+additions made in this fork (AMBER force-field constraints, GB solvation,
+FK-steering, covalent-ligand handling, and related code) are licensed
+under the Apache License, Version 2.0.
+
+Upstream project: https://github.com/jwohlwend/boltz
