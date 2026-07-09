@@ -1,0 +1,8 @@
+Single point GB energy (igb=5, OBC II)
+ &cntrl
+   imin=1, maxcyc=0,
+   igb=5, ntb=0,
+   cut=9999.0,
+   rbornstat=1,
+   ntp=0, ntc=1, ntf=1,
+ /

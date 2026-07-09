@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+*.so
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Model weights / caches
+*.ckpt
+*.pt
+*.pth
+~/.boltz/
+
+# Experiment outputs (do not commit)
+output/
+outputs/
+*.log
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store

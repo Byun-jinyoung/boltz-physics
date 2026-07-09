@@ -1,0 +1,7 @@
+single point igb=5
+ &cntrl
+   imin=1, maxcyc=0,
+   igb=5, ntb=0,
+   cut=9999.0,
+   ntp=0, ntc=1, ntf=1,
+ /
